@@ -1,0 +1,18 @@
+# Python and notebooks
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets and model weights downloaded at run time (CIFAR-100 goes to ./data)
+data/
+*.pt
+*.pth
+*.safetensors
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+# Versions were not pinned when the notebooks were run.
+# The only recorded version is torch 2.10.0 (CUDA 12.8 build), printed in the HW1 notebook.
+torch
+torchvision
+transformers
+datasets
+tiktoken
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+pillow
+jupyter
